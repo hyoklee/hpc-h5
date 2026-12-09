@@ -4,16 +4,16 @@ This repository tracks HDF5 test results from major HPC systems (Frontier and Pe
 
 ## Latest Test Results
 
-Generated on: 2026-12-08 17:29:52 UTC
+Generated on: 2026-12-09 19:46:43 UTC
 
 ## Summary
 
-- **Total HPC Builds**: 26
+- **Total HPC Builds**: 32
 - **Unique Sites**: 5
-- **Total Tests**: 68,244
-- **Tests Passed**: 68,121
-- **Tests Failed**: 123
-- **Pass Rate**: 99.82%
+- **Total Tests**: 92,960
+- **Tests Passed**: 92,960
+- **Tests Failed**: 0
+- **Pass Rate**: 100.00%
 
 ## Build Results
 
@@ -22,29 +22,35 @@ Generated on: 2026-12-08 17:29:52 UTC
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | clang-14.0 | 2.4.0 | ✅ | ✅ | 3531/3531 | 100.0% |
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | clang-14.0 | 2.4.0 | ✅ | ✅ | 3531/3531 | 100.0% |
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3527/3527 | 100.0% |
-| corona | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3527/3527 | 100.0% |
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | icx-2025.2 | 2.4.0 | ✅ | ✅ | 3265/3265 | 100.0% |
 | corona | x86_64 | rh-8.10 | ompi-4.1.2 | icx-2025.2 | 2.4.0 | ✅ | ✅ | 3265/3265 | 100.0% |
 | dane | x86_64 | rh-8.10 | ompi-4.1.2 | clang-14.0 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
-| dane | x86_64 | rh-8.10 | ompi-4.1.2 | clang-14.0 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
-| dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-12.1 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
+| dane | x86_64 | rh-8.10 | ompi-4.1.2 | clang-14.0 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
 | dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-12.1 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
+| dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-12.1 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
 | dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
-| dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3263/3264 | 100.0% |
+| dane | x86_64 | rh-8.10 | ompi-4.1.2 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3264/3264 | 100.0% |
 | dane | x86_64 | rh-8.10 | ompi-4.1.2 | icx-2025.2 | 2.4.0 | ✅ | ✅ | 3529/3529 | 100.0% |
-| dane | x86_64 | rh-8.10 | ompi-4.1.2 | icx-2025.2 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
+| dane | x86_64 | rh-8.10 | ompi-4.1.2 | icx-2025.2 | 2.4.0 | ✅ | ✅ | 3529/3529 | 100.0% |
+| frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | cce-20.0 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
 | frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | cce-20.0 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
 | frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | cce-21.0 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | cce-21.0 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | gcc-14.2 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
 | frontier | x86_64 | suse-es-15-sp6 | cmpich-9.0.1 | gcc-14.2 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
 | perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | aocc-4.1 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | aocc-4.1 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | cce-20.0 | 2.4.0 | ✅ | ✅ | 3493/3493 | 100.0% |
 | perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | cce-20.0 | 2.4.0 | ✅ | ✅ | 3493/3493 | 100.0% |
 | perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | gcc-14 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | gcc-14 | 2.4.0 | ✅ | ✅ | 3496/3496 | 100.0% |
+| perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | nvc-25.9 | 2.4.0 | ✅ | ✅ | 3495/3495 | 100.0% |
 | perlmutter | x86_64 | suse-es-15-sp5 | cmpich-8.1.3... | nvc-25.9 | 2.4.0 | ✅ | ✅ | 3495/3495 | 100.0% |
 | tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | cce-20.0 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
-| tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | cce-20.0 | 2.4.0 | ✅ | ✅ | 3160/3282 | 96.3% |
+| tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | cce-20.0 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
 | tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
-| tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 3263/3263 | 100.0% |
+| tuolumne | x86_64 | rh-8.10 | cmpich-9.0.1 | gcc-13.3 | 2.4.0 | ✅ | ✅ | 0/0 | 0.0% |
 
 ## Detailed Statistics
 
@@ -55,16 +61,16 @@ Generated on: 2026-12-08 17:29:52 UTC
 - **Total Build Errors**: 0
 
 ### Test Statistics
-- **Tests Not Run**: 213
-- **Tests Failed**: 123
-- **Tests Passed**: 68121
+- **Tests Not Run**: 292
+- **Tests Failed**: 0
+- **Tests Passed**: 92960
 
 ### Compiler Performance
 1. **icx-2025.2** (2.4.0, ompi-4.1.2): 100.00% (3265 tests)
 2. **icx-2025.2** (2.4.0, ompi-4.1.2): 100.00% (3529 tests)
-3. **clang-14.0** (2.4.0, ompi-4.1.2): 100.00% (3531 tests)
+3. **clang-14.0** (2.4.0, ompi-4.1.2): 100.00% (3264 tests)
 4. **gcc-13.3** (2.4.0, ompi-4.1.2): 100.00% (3527 tests)
-5. **clang-14.0** (2.4.0, ompi-4.1.2): 100.00% (3264 tests)
+5. **clang-14.0** (2.4.0, ompi-4.1.2): 100.00% (3531 tests)
 
 ---
-*Report generated by CDash HPC Parser on 2026-12-08 17:29:52 UTC*
+*Report generated by CDash HPC Parser on 2026-12-09 19:46:43 UTC*
